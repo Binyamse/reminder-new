@@ -1,0 +1,9 @@
+
+version: "3.8"
+services:
+  email-reminder:
+    build: .
+    container_name: email-reminder
+    restart: unless-stopped
+    env_file:
+      - .env

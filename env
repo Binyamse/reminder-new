@@ -1,0 +1,14 @@
+SMTP_HOST=email.enatbanksc.com
+SMTP_PORT=587
+SMTP_USER=noreply
+SMTP_PASS=NoPass@Reply123
+SMTP_FROM=noreply@enatbanksc.com
+SMTP_TO=Tefera.Gimbi@enatbanksc.com,zelalem.addis@enatbanksc.com,Tesfaye.Kebede@enatbanksc.com,mesfin.seyoum@enatbanksc.com,hiwot.teshome@enatbanksc.com
+
+SMTP_USE_TLS=true
+SMTP_USE_SSL=false
+SMTP_TLS_INSECURE=true
+SMTP_TLS_MIN_VERSION=TLSV1_2
+
+TZ=Africa/Addis_Ababa
+SCHEDULE_HOUR=9
